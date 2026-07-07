@@ -1,1 +1,3 @@
-escola.db 
+escola.db
+.streamlit/
+__pycache__/
